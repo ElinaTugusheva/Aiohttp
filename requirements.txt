@@ -1,0 +1,2 @@
+aiohttp==3.9.1
+aiohttp-session==2.12.0
